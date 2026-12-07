@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+  --font-sans: 'Inter', Arial, sans-serif;
+  --color-brand: #00aaff;
+  --color-brand-dark: #0084cc;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    @apply m-0 bg-white text-gray-900 transition-colors duration-250 dark:bg-slate-900 dark:text-slate-50;
+  }
+}
